@@ -124,10 +124,9 @@ website-time-machine
 
 ## Installation
 
-Clone the repository:
+Clone the repository, then:
 
 ```
-git clone https://github.com/yourusername/website-time-machine.git
 cd website-time-machine
 ```
 
