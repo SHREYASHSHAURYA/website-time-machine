@@ -1,0 +1,57 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Website Time Machine</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Website Time Machine</h1>
+
+      <div class="input-section">
+        <input id="siteURL" placeholder="Website URL (optional)" />
+
+        <input id="siteName" placeholder="Website Name" />
+
+        <textarea
+          id="description"
+          placeholder="Website description or homepage text"
+        ></textarea>
+      </div>
+
+      <div class="mode-section">
+        <h2>Select Era</h2>
+
+        <div class="mode-grid">
+          <button class="mode" data-mode="1996">1996 Early Web</button>
+          <button class="mode" data-mode="2008">2008 Web 2.0</button>
+          <button class="mode" data-mode="2015">2015 Startup</button>
+          <button class="mode" data-mode="2045">2045 AI Grid</button>
+          <button class="mode" data-mode="medieval">
+            Medieval Marketplace
+          </button>
+          <button class="mode" data-mode="cyberpunk">Cyberpunk Network</button>
+        </div>
+      </div>
+
+      <div class="actionButtons">
+        <button id="generate">Generate</button>
+        <button id="randomMode">Random Era</button>
+        <button id="compareMode">Compare Eras</button>
+      </div>
+
+      <h2>Preview</h2>
+
+      <button id="copyHTML">Copy HTML</button>
+
+      <div id="preview"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

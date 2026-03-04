@@ -1,0 +1,133 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #111;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 900px;
+  margin: auto;
+  padding: 40px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #222;
+  border: 1px solid #444;
+  color: white;
+}
+
+textarea {
+  height: 120px;
+}
+
+.mode-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.mode {
+  padding: 12px;
+  background: #222;
+  border: 1px solid #555;
+  color: white;
+  cursor: pointer;
+}
+
+.mode.active {
+  background: #4caf50;
+}
+
+#generate {
+  background: #2196f3;
+}
+
+#randomMode {
+  background: #1976d2;
+}
+
+#compareMode {
+  background: #1565c0;
+}
+
+#preview {
+  margin-top: 30px;
+  padding: 20px;
+  background: white;
+  color: black;
+  min-height: 300px;
+  overflow: auto;
+  max-width: 100%;
+}
+
+#copyHTML {
+  margin-bottom: 10px;
+  padding: 10px 18px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.compareGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.compareCard {
+  background: #111;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.compareTitle {
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.compareWrapper {
+  width: 100%;
+  overflow: hidden;
+  background: white;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+  transform-origin: center center;
+}
+
+.compareWrapper:hover {
+  transform: scale(1.5);
+  z-index: 10;
+  position: relative;
+}
+
+.compareFrame {
+  display: block;
+  border: none;
+  pointer-events: none;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.actionButtons button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  color: white;
+}
